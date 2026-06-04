@@ -1,0 +1,25 @@
+﻿jp,en,id,de,ex,jpAudio,enAudio,idAudio,deAudio,mode,choiceA,choiceB,focus
+弱形 can,I can do it.,Saya bisa melakukannya.,Ich kann es tun.,can は文中で弱く /kən/ のように聞こえます。強く言う時だけ /kæn/ に近くなります。,,,,,weak,can /kən/,can /kæn/,弱く読まれる can を聞き分ける
+弱形 to,I want to go.,Saya ingin pergi.,Ich möchte gehen.,to は /tuː/ ではなく /tə/ のように短く弱く聞こえます。want to はつながって wanna に近くなることもあります。,,,,,weak,to /tə/,two /tuː/,弱形 to と強い two の違い
+弱形 for,This is for you.,Ini untuk Anda.,Das ist für dich.,for は文中で /fər/ のように弱くなります。内容語ではなく機能語なので短く聞こえます。,,,,,weak,for /fər/,four /fɔːr/,弱形 for と four の違い
+弱形 of,A cup of tea.,Secangkir teh.,Eine Tasse Tee.,of は /əv/ または /ə/ のように弱くなります。cup of は cupə のようにつながります。,,,,,weak,of /əv/,off /ɔːf/,of と off の聞き分け
+弱形 and,Bread and butter.,Roti dan mentega.,Brot und Butter.,and は /ənd/ ではなく /ən/ や /n/ だけに近くなることがあります。,,,,,weak,and /ən/,end /end/,and の弱形を聞き取る
+弱形 have,I should have called.,Saya seharusnya menelepon.,Ich hätte anrufen sollen.,助動詞の後の have は /əv/ のように弱くなります。should have は should've に近く聞こえます。,,,,,weak,have /əv/,have /hæv/,should have の弱形
+弱形 do,What do you mean?,Apa maksud Anda?,Was meinst du?,do は疑問文の補助動詞では /də/ のように弱くなり、what do you は whaddaya に近く聞こえます。,,,,,weak,do /də/,do /duː/,補助動詞 do の弱形
+弱形 are,What are you doing?,Apa yang Anda lakukan?,Was machst du?,are は /ər/ のように短くなり、what are は what're のようにつながります。,,,,,weak,are /ər/,R /ɑːr/,are の弱形
+母音 /iː/ と /ɪ/,ship / sheep,kapal / domba,Schiff / Schaf,sheep は長く緊張した /iː/、ship は短く少しゆるい /ɪ/ です。日本語の「イ」だけで処理しないことが重要です。,,,,,vowel,ship /ʃɪp/,sheep /ʃiːp/,/ɪ/ と /iː/
+母音 /æ/ と /ʌ/,cap / cup,topi / cangkir,Kappe / Tasse,"cat, cap の /æ/ は口を横にも縦にも開きます。cup の /ʌ/ は短く中央寄りです。",,,,,vowel,cap /kæp/,cup /kʌp/,/æ/ と /ʌ/
+母音 /ɑː/ と /ʌ/,cart / cut,gerobak / memotong,Karren / schneiden,cart の /ɑː/ は長く深い音、cut の /ʌ/ は短く中央寄りです。,,,,,vowel,cart /kɑːrt/,cut /kʌt/,/ɑː/ と /ʌ/
+母音 /e/ と /æ/,bed / bad,tempat tidur / buruk,Bett / schlecht,bed は日本語のエに近いですが短い音です。bad は口を大きめに開く /æ/ です。,,,,,vowel,bed /bed/,bad /bæd/,/e/ と /æ/
+母音 /ɔː/ と /oʊ/,caught / coat,tertangkap / mantel,gefangen / Mantel,caught は口を丸めた長めの /ɔː/、coat は /oʊ/ と二重母音で動きがあります。,,,,,vowel,caught /kɔːt/,coat /koʊt/,/ɔː/ と /oʊ/
+母音 /ʊ/ と /uː/,full / fool,penuh / orang bodoh,voll / Narr,full は短くゆるい /ʊ/、fool は長く緊張した /uː/ です。,,,,,vowel,full /fʊl/,fool /fuːl/,/ʊ/ と /uː/
+曖昧母音 schwa,about,tentang,über,about の最初の a は /ə/ です。日本語のアとは違い、力を抜いた短い中央母音です。,,,,,vowel,about /əˈbaʊt/,a bat /ə bæt/,schwa /ə/
+母音 /ɜːr/ と /ɑːr/,bird / bard,burung / penyair,Vogel / Barde,bird の /ɜːr/ は舌を反らせる r 色の母音です。bard はより開いた /ɑːr/ です。,,,,,vowel,bird /bɜːrd/,bard /bɑːrd/,r 色母音
+子音 r と l,right / light,kanan / cahaya,rechts / Licht,r は舌先を上あごにつけず、l は舌先を歯茎につけます。日本語のラ行でまとめないことが大切です。,,,,,consonant,right /raɪt/,light /laɪt/,r と l
+子音 v と b,very / berry,sangat / beri,sehr / Beere,v は上の歯を下唇に軽く当てて摩擦させます。b は唇を閉じて破裂させます。,,,,,consonant,very /ˈveri/,berry /ˈberi/,v と b
+子音 θ と s,think / sink,berpikir / tenggelam,denken / sinken,θ は舌を歯の間に近づけて息を通します。s は舌を出さずに鋭い摩擦音です。,,,,,consonant,think /θɪŋk/,sink /sɪŋk/,θ と s
+子音 ð と z,then / zen,lalu / zen,dann / Zen,ð は有声の th です。舌を歯の近くに置き、声を出して摩擦させます。,,,,,consonant,then /ðen/,zen /zen/,ð と z
+子音 f と h,fan / hand,kipas / tangan,Ventilator / Hand,f は歯と唇で摩擦を作ります。h は喉から息を出すだけで、唇や歯で摩擦を作りません。,,,,,consonant,fan /fæn/,hand /hænd/,f と h
+子音 n と ŋ,sin / sing,dosa / bernyanyi,Sünde / singen,sing の最後は /g/ を強く言わず、舌の奥で鼻に抜ける /ŋ/ です。,,,,,consonant,sin /sɪn/,sing /sɪŋ/,n と ŋ
+子音 s と ʃ,see / she,melihat / dia perempuan,sehen / sie,s は鋭く前方、ʃ は唇を少し丸めて広い摩擦音になります。,,,,,consonant,see /siː/,she /ʃiː/,s と sh
+語末 t と d,seat / seed,kursi / biji,Sitz / Samen,語末の t と d は母音の長さにも影響します。seed の母音は seat より長く聞こえやすいです。,,,,,consonant,seat /siːt/,seed /siːd/,語末 t と d
